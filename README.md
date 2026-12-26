@@ -1,0 +1,1 @@
+# Static-puffy-page
