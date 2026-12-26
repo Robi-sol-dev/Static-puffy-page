@@ -1,0 +1,43 @@
+* {
+    margin: auto;
+    padding: auto;
+}
+
+img {
+    max-width: 100%;
+}
+
+.banner {
+    align-items: center;
+}
+
+.bluebg {
+    background-color: rgba(0, 128, 105, 0.854);
+    text-align: center;
+    color: white;
+}
+
+.threepuppies {
+    width: 960px;
+    display: flex;
+}
+
+.threepuppies p {
+    background-color: red;
+    height: 295px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 50px;
+}
+
+.twopuppies {
+    display: flex;
+    gap: 30px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.morepuppies {
+    text-align: center;
+    margin-bottom: 25px;
+}

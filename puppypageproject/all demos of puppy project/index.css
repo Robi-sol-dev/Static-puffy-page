@@ -1,0 +1,21 @@
+        body {
+            width: 1000px;
+            font-size: 5px;
+        }
+        
+        html {
+            font-size: 5px;
+        }
+        
+        div {
+            background-color: aqua;
+        }
+        
+        #rem div {
+            font-size: 2 rem;
+        }
+        
+        p {
+            font-size: 2rem;
+            border: 1px solid;
+        }

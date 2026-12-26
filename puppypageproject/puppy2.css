@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+}
+
+.Bluebg {
+    background-color: #32485D;
+    text-align: center;
+    color: white;
+    padding-bottom: 10px;
+    padding-top: 5px;
+}
+
+#Banner {
+    margin-bottom: 30px;
+}
+
+.ThreePuppies {
+    display: flex;
+    justify-content: center;
+}
+
+.MissingPuppy {
+    background-color: #E94E5E;
+    width: 310px;
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.MissingPuppy p {
+    font-size: 60px;
+    text-align: center;
+}
+
+.MorePuppies {
+    text-align: center;
+    margin: 30px;
+}
+
+.TwoPuppies {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+footer h2 {
+    padding-bottom: 40px;
+    padding-top: 30px;
+}
